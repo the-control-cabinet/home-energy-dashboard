@@ -1,5 +1,4 @@
-# Whole-Home Energy and Utility Metering Dashboard (Planned)
-
+# Whole-Home Energy and Utility Metering Dashboard
 **Bringing every utility into one metering and cost view, the way a BMS energy module does: smart-meter electricity and gas, tariffs and cost tracking, EV charging, mains water and sewerage, and circuit-level sub-metering from current clamps. KPIs like baseload, heating gas per degree-day and cost per day turn the data into decisions.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
@@ -12,7 +11,7 @@
 > - **This project:** a **metering hierarchy**, tariff-correct **costs**, **KPIs** and a dashboard.
 > - **Prerequisite:** the supplier integration's entries need tidying up (161 config entries, with duplicate cost trackers).
 
-**Portfolio position:** Management level · energy and metering (portfolio project #5). Related: [Mains water metering](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Heating plant monitoring](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome) · [HA integration schedule](https://github.com/the-control-cabinet/home-assistant-integration-schedule) · [Optimum start/stop](https://github.com/the-control-cabinet/optimum-start-stop-supervisory) · [Demand-side energy management](https://github.com/the-control-cabinet/demand-side-energy-management) · [OpenTherm control](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome)
+**Portfolio position:** Management level · energy and metering. Related: [Mains water metering](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Heating plant monitoring](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome) · [HA integration schedule](https://github.com/the-control-cabinet/home-assistant-integration-schedule) · [Optimum start/stop](https://github.com/the-control-cabinet/optimum-start-stop-supervisory) · [Demand-side energy management](https://github.com/the-control-cabinet/demand-side-energy-management) · [OpenTherm control](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome)
 
 ---
 
