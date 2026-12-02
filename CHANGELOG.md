@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.0] - 2026-12-02 (batch 23)
+- New section **Findings already**: the calorific value error (every gas kWh ~1.9× high), the gas per degree-day baseline and gas vs expected, the 23:00 statistics bucket.
+
 ## [0.1.3] - 2026-12-01 (batch 22)
 - README: status moved from the title to the status badge; portfolio numbering replaced by the programme steps (A-F) and levels; portfolio badge links to the account page.
 

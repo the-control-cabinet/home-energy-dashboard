@@ -53,6 +53,12 @@ The pattern, as in a BMS: **main meter → sub-meters → calculated remainder**
 | **Unmetered remainder** | Main minus sub-meters | Coverage of the metering |
 | **Carbon** | kWh × grid intensity | Shift flexible loads (EV) to low-carbon periods |
 
+## Findings already (Nov 2026)
+
+- **Every gas kWh in Home Assistant was ~1.9× high.** Half-hourly m³ against kWh gave ~21.8 kWh/m³ (should be ~11.2); the energy integration's calorific value was set to **76.6 MJ/m³** against the bill's **40.1**. Fixed 29 Nov; readings before the fix stay high in history (scale × 0.5235 in any analysis). The bill's own formula (m³ × 1.02264 × CV ÷ 3.6) was the check ([plant doc 20](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome/blob/main/docs/20-gas-use-vs-weather-and-condensing.md)).
+- **Gas baseline:** ~11.9 kWh per degree-day + 20 kWh/day (base 15.5 °C, residual SD ~17 kWh), now a daily **gas vs expected** sensor; the first M&V reference for the heating changes.
+- **Method:** daily counters from long-term statistics need the **23:00 hourly bucket**; the 00:00 bucket repeats the previous day.
+
 ## 4. Tidy-up first: the supplier integration
 - **161 config entries** for the energy supplier integration, most likely **duplicate cost trackers or target-rate sensors** from earlier set-up attempts.
 - Plan:
