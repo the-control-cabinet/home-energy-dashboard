@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.1] - 2026-12-09 (batch 34, repo review)
+- README: dated "Where it stands (9 Dec 2026)" line added.
+
 ## [0.2.0] - 2026-12-02 (batch 23)
 - New section **Findings already**: the calorific value error (every gas kWh ~1.9× high), the gas per degree-day baseline and gas vs expected, the 23:00 statistics bucket.
 

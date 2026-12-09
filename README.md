@@ -10,6 +10,8 @@
 > - **Live already:** the data sources (smart-meter data, the energy supplier's tariffs and cost trackers, the EV charger, mains water metering, and current clamps on several circuits).
 > - **This project:** a **metering hierarchy**, tariff-correct **costs**, **KPIs** and a dashboard.
 > - **Prerequisite:** the supplier integration's entries need tidying up (161 config entries, with duplicate cost trackers).
+>
+> **Where it stands (9 Dec 2026):** planned, data sources live: smart-meter, supplier, EV, water and carbon feeds in HA; the calorific-value error fixed and gas vs expected tracked daily; the dashboard itself still to build (161 supplier entries to tidy).
 
 **Portfolio position:** Management level · energy and metering. Related: [Mains water metering](https://github.com/the-control-cabinet/mains-water-metering-modbus-rtu) · [Heating plant monitoring](https://github.com/the-control-cabinet/heating-plant-monitoring-esphome) · [HA integration schedule](https://github.com/the-control-cabinet/home-assistant-integration-schedule) · [Optimum start/stop](https://github.com/the-control-cabinet/optimum-start-stop-supervisory) · [Demand-side energy management](https://github.com/the-control-cabinet/demand-side-energy-management) · [OpenTherm control](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome)
 
