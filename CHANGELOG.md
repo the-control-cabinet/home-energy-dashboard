@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.2] - 2026-12-10 (batch 35)
+- Gas history corrected (11 Aug-29 Nov window found from the data; 8 statistics; later totals stepped down); new `tools/gasfix.py` (preview by default); README findings.
+
 ## [0.2.1] - 2026-12-09 (batch 34, repo review)
 - README: dated "Where it stands (9 Dec 2026)" line added.
 
