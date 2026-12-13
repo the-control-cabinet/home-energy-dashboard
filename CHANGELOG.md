@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.3.0] - 2026-12-13 (batch 38)
+- Findings Dec 2026: virtual gas sub-metering by circuit and underfloor zone in kWh and £ (live), condensing by circuit, M&V note on overlapping changes. Status line; About text.
+
 ## [0.2.2] - 2026-12-10 (batch 35)
 - Gas history corrected (11 Aug-29 Nov window found from the data; 8 statistics; later totals stepped down); new `tools/gasfix.py` (preview by default); README findings.
 
