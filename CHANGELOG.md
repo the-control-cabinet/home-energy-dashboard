@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.4.0] - 2026-12-14 (batch 39)
+- Findings: gas split from actual meter kWh, per-minute split validated against a half-hourly regression, radiator zones, midnight carry-over fix. Status line.
+
 ## [0.3.0] - 2026-12-13 (batch 38)
 - Findings Dec 2026: virtual gas sub-metering by circuit and underfloor zone in kWh and £ (live), condensing by circuit, M&V note on overlapping changes. Status line; About text.
 
