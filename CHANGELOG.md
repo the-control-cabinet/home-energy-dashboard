@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.5.0] - 2026-12-15 (batch 40)
+- Findings: Lounge share is its weekend schedule; one radiator zone's 63 % share is genuine; data-quality monitor on the split. Status line.
+
 ## [0.4.0] - 2026-12-14 (batch 39)
 - Findings: gas split from actual meter kWh, per-minute split validated against a half-hourly regression, radiator zones, midnight carry-over fix. Status line.
 
